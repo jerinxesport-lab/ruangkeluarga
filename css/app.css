@@ -349,3 +349,12 @@ td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
     opacity: 0;
   }
 }
+/* === Ganti Logo Halaman Depan === */
+.awal .logo {
+  background: url('../icons/icon-222.png?v=2') center/cover no-repeat !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.awal .logo svg {
+  display: none !important;
+}
