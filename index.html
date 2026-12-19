@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RuangKeluarga</title>
+<meta name="description" content="Aplikasi keluarga: album foto, lokasi & zona aman, verifikasi kamera, tugas, prestasi, chat, kalender, dan daftar belanja.">
+<meta name="theme-color" content="#F4F7FB">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="RuangKeluarga">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/app.css?v=1.0.0">
+</head>
+<body>
+<div id="muat"></div>
+<div id="app"><div class="awal"><div class="logo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="6" r="2.6"/><circle cx="16.5" cy="7.5" r="2.1"/><path d="M3.5 21v-6.5A4.5 4.5 0 0 1 8 10a4.5 4.5 0 0 1 4.5 4.5V21"/><path d="M12.5 21v-4a4 4 0 0 1 8 0v4"/></svg></div><h1>RuangKeluarga</h1><p class="sub">Memuat…</p></div></div>
+<div class="lembarbg" id="lembar" onclick="if(event.target===this)UI.tutup()"><div class="lembar" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:20px">Aktifkan JavaScript untuk memakai RuangKeluarga.</p></noscript>
+<script src="js/config.js?v=1.0.0"></script>
+<script src="js/ikon.js?v=1.0.0"></script>
+<script src="js/inti.js?v=1.0.0"></script>
+<script src="js/peta.js?v=1.0.0"></script>
+<script src="js/halaman.js?v=1.0.0"></script>
+<script>Aplikasi.awal();</script>
+</body>
+</html>
