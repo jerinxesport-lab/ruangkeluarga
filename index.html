@@ -19,7 +19,8 @@
 </head>
 <body>
 <div id="muat"></div>
-<div id="app"><div class="awal"><div class="logo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="6" r="2.6"/><circle cx="16.5" cy="7.5" r="2.1"/><path d="M3.5 21v-6.5A4.5 4.5 0 0 1 8 10a4.5 4.5 0 0 1 4.5 4.5V21"/><path d="M12.5 21v-4a4 4 0 0 1 8 0v4"/></svg></div><h1>RuangKeluarga</h1><p class="sub">Memuat…</p></div></div>
+<div id="app"><div class="awal"><div class="gelembung-latar"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="logo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="6" r="2.6"/><circle cx="16.5" cy="7.5" r="2.1"/><path d="M3.5 21v-6.5A4.5 4.5 0 0 1 8 10a4.5 4.5 0 0 1 4.5 4.5V21"/><path d="M12.5 21v-4a4 4 0 0 1 8 0v4"/></svg></div><h1>RuangKeluarga</h1><p class="sub">Memuat…</p></div></div>
 <div class="lembarbg" id="lembar" onclick="if(event.target===this)UI.tutup()"><div class="lembar" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <noscript><p style="padding:20px">Aktifkan JavaScript untuk memakai RuangKeluarga.</p></noscript>
@@ -28,6 +29,21 @@
 <script src="js/inti.js?v=1.0.0"></script>
 <script src="js/peta.js?v=1.0.0"></script>
 <script src="js/halaman.js?v=1.0.0"></script>
-<script>Aplikasi.awal();</script>
+<script>
+  Aplikasi.awal();
+  const pasangGelembung = () => {
+    const awal = document.querySelector('.awal');
+    if (awal && !awal.querySelector('.gelembung-latar')) {
+      const wadah = document.createElement('div');
+      wadah.className = 'gelembung-latar';
+      wadah.innerHTML = '<span></span><span></span><span></span><span></span><span></span><span></span>';
+      awal.prepend(wadah);
+    }
+  };
+  pasangGelembung();
+  new MutationObserver(pasangGelembung).observe(document.getElementById('app'), { childList: true });
+</script>
+
+
 </body>
 </html>

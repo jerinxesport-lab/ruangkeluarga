@@ -301,3 +301,51 @@ td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top}
 }
 @media (min-width:600px){.foto{grid-template-columns:repeat(4,1fr)}}
 @media print{.side,.nav,.top,.chips,.btns,.tulis,.noprint{display:none!important}body{background:#fff}.card{box-shadow:none;border:1px solid #ddd;break-inside:avoid}main{padding:0}}
+/* === Animasi Gelembung Cahaya Halaman Depan === */
+.awal {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.gelembung-latar {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.gelembung-latar span {
+  position: absolute;
+  bottom: -100px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.95), rgba(37, 211, 102, 0.6));
+  border: 1px solid rgba(37, 211, 102, 0.45)
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
+  animation: mengambang 10s infinite ease-in;
+}
+
+.gelembung-latar span:nth-child(1) { width: 70px; height: 70px; left: 10%; animation-duration: 13s; animation-delay: 0s; }
+.gelembung-latar span:nth-child(2) { width: 35px; height: 35px; left: 28%; animation-duration: 10s; animation-delay: 2s; }
+.gelembung-latar span:nth-child(3) { width: 95px; height: 95px; left: 50%; animation-duration: 16s; animation-delay: 1s; }
+.gelembung-latar span:nth-child(4) { width: 45px; height: 45px; left: 72%; animation-duration: 11s; animation-delay: 4s; }
+.gelembung-latar span:nth-child(5) { width: 80px; height: 80px; left: 85%; animation-duration: 15s; animation-delay: 2.5s; }
+.gelembung-latar span:nth-child(6) { width: 28px; height: 28px; left: 42%; animation-duration: 9s; animation-delay: 5s; }
+
+@keyframes mengambang {
+  0% {
+    transform: translateY(0) translateX(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-115vh) translateX(25px) scale(1.15);
+    opacity: 0;
+  }
+}
